@@ -1,0 +1,28 @@
+C:\C#\ödev3\bin\Debug\net8.0\ödev3.exe
+C:\C#\ödev3\bin\Debug\net8.0\ödev3.deps.json
+C:\C#\ödev3\bin\Debug\net8.0\ödev3.runtimeconfig.json
+C:\C#\ödev3\bin\Debug\net8.0\ödev3.dll
+C:\C#\ödev3\bin\Debug\net8.0\ödev3.pdb
+C:\C#\ödev3\obj\Debug\net8.0\ödev3.GeneratedMSBuildEditorConfig.editorconfig
+C:\C#\ödev3\obj\Debug\net8.0\ödev3.AssemblyInfoInputs.cache
+C:\C#\ödev3\obj\Debug\net8.0\ödev3.AssemblyInfo.cs
+C:\C#\ödev3\obj\Debug\net8.0\ödev3.csproj.CoreCompileInputs.cache
+C:\C#\ödev3\obj\Debug\net8.0\ödev3.dll
+C:\C#\ödev3\obj\Debug\net8.0\refint\ödev3.dll
+C:\C#\ödev3\obj\Debug\net8.0\ödev3.pdb
+C:\C#\ödev3\obj\Debug\net8.0\ödev3.genruntimeconfig.cache
+C:\C#\ödev3\obj\Debug\net8.0\ref\ödev3.dll
+C:\Users\Yunus Emre\Desktop\24103021074-yunusemresözkesen\ödev3\bin\Debug\net8.0\ödev3.exe
+C:\Users\Yunus Emre\Desktop\24103021074-yunusemresözkesen\ödev3\bin\Debug\net8.0\ödev3.deps.json
+C:\Users\Yunus Emre\Desktop\24103021074-yunusemresözkesen\ödev3\bin\Debug\net8.0\ödev3.runtimeconfig.json
+C:\Users\Yunus Emre\Desktop\24103021074-yunusemresözkesen\ödev3\bin\Debug\net8.0\ödev3.dll
+C:\Users\Yunus Emre\Desktop\24103021074-yunusemresözkesen\ödev3\bin\Debug\net8.0\ödev3.pdb
+C:\Users\Yunus Emre\Desktop\24103021074-yunusemresözkesen\ödev3\obj\Debug\net8.0\ödev3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Yunus Emre\Desktop\24103021074-yunusemresözkesen\ödev3\obj\Debug\net8.0\ödev3.AssemblyInfoInputs.cache
+C:\Users\Yunus Emre\Desktop\24103021074-yunusemresözkesen\ödev3\obj\Debug\net8.0\ödev3.AssemblyInfo.cs
+C:\Users\Yunus Emre\Desktop\24103021074-yunusemresözkesen\ödev3\obj\Debug\net8.0\ödev3.csproj.CoreCompileInputs.cache
+C:\Users\Yunus Emre\Desktop\24103021074-yunusemresözkesen\ödev3\obj\Debug\net8.0\ödev3.dll
+C:\Users\Yunus Emre\Desktop\24103021074-yunusemresözkesen\ödev3\obj\Debug\net8.0\refint\ödev3.dll
+C:\Users\Yunus Emre\Desktop\24103021074-yunusemresözkesen\ödev3\obj\Debug\net8.0\ödev3.pdb
+C:\Users\Yunus Emre\Desktop\24103021074-yunusemresözkesen\ödev3\obj\Debug\net8.0\ödev3.genruntimeconfig.cache
+C:\Users\Yunus Emre\Desktop\24103021074-yunusemresözkesen\ödev3\obj\Debug\net8.0\ref\ödev3.dll
